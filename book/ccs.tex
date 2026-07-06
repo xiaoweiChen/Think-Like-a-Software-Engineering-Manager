@@ -41,6 +41,7 @@
 
 \usepackage{tabularx}
 \usepackage{longtable}
+\usepackage[table]{xcolor}
 \usepackage{booktabs}
 \usepackage{multirow}
 \usepackage{bbding}
@@ -214,20 +215,20 @@
 
 % Def \filename
 \NewDocumentCommand { \filename } { m }
-{ \noindent  \medskip \textit { #1 } \vspace*{ -1ex } \nopagebreak[4] }
+{ \medskip \noindent  \medskip \textit { #1 } \vspace*{ -1ex } \nopagebreak[4] }
 
 % Def \mySamllsection
 \NewDocumentCommand { \mySamllsection } { m }
-{\vspace{ 0.2cm } \noindent \textbf { #1 } \vspace*{ 0.05cm } \nopagebreak[4]
+{\medskip\medskip\vspace{ 0.2cm } \noindent \textbf { #1 } \vspace*{ 0.05cm } \nopagebreak[4]
  \addcontentsline{toc}{paragraph}{\hspace*{1.2cm}{#1}}
 }
 
 \NewDocumentCommand { \mySamllsectionNoContent } { m }
-{\vspace{ 0.2cm } \noindent \textbf { #1 } \vspace*{ 0.05cm } \nopagebreak[4]
+{\medskip\medskip\vspace{ 0.2cm } \noindent \textbf { #1 } \vspace*{ 0.05cm } \nopagebreak[4]
 }
 
 \NewDocumentCommand { \mySamllsubsection } { m }
-{\vspace{ 0.2cm } \noindent \textbf { #1 } \vspace*{ 0.05cm } \nopagebreak[4]
+{\medskip\medskip\vspace{ 0.2cm } \noindent \textbf { #1 } \vspace*{ 0.05cm } \nopagebreak[4]
  \addcontentsline{toc}{subparagraph}{\hspace*{2.0cm}{#1}}
 }
 
