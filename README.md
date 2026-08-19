@@ -2,7 +2,7 @@
 
 *使用现代架构实践设计健壮的 C++ 系统*
 
-<a><img src="cover.png" height="256px" align="right"></a>
+<a><img src="book/cover.png" height="256px" align="right"></a>
 
 * 作者：阿坎沙·古普塔
 
