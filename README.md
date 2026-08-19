@@ -1,6 +1,6 @@
 # 执剑与执棋
 
-*使用现代架构实践设计健壮的 C++ 系统*
+*像软件工程管理经理那样思考*
 
 <a><img src="book/cover.png" height="256px" align="right"></a>
 
